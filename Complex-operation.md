@@ -1,4 +1,5 @@
-**Complex operation** represents some composite operation, which can be an aggregation both of atomic and complex operations (yeah, with unlimited nesting).
+# Complex operation 
+Such thing represents some composite operation, which can be an aggregation both of atomic and complex operations (yeah, with unlimited nesting).
 Instead of defining execution and rollback handlers (like for [atomic ones](https://github.com/CallStackRunner/RollbackableOperations/wiki/Atomic-operation)) for such kind of operations, you already have an implemented way of processing:
 
 ## Execution
