@@ -13,4 +13,9 @@ Some unmentioned features of execution processing:
 ## Rollback
 "Grab all operations that are associated with this complex operation and try to rollback them in order reverse the order they are specified before. If any operation rollback is failed then consider the whole complex operation rollback as failed"
 
-TODO: examples
+## Examples
+* [Example of usage](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/ComplexOperationsUsage.cs)
+* [Example of nested complex operations usage](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/NestedComplexOperationsUsage.cs)
+* [Example of complex operation execution failure handling](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/OperationsExecutionFailureHandling.cs)
+* [Example of failed operation self-rollback configuration](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/FailedOperationsSelfRollbackConfiguration.cs)
+* [Example of execution rollback failure handling](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/ExecutionRollbackFailureHandling.cs)
