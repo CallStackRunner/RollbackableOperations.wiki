@@ -1,1 +1,0 @@
-The whole point of this library is to help .NET developers to organize their code so that they can execute/rollback their simple/complex units of work separately, without breaking simplicity of code, in unified way of declaring such operations, without reinvent the wheel when you should build some transaction-based system.
