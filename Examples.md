@@ -1,0 +1,7 @@
+* [Atomic operations usage](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/AtomicOperationsUsage.cs)
+* [Complex operations usage](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/ComplexOperationsUsage.cs)
+* [Nested complex operations usage](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/NestedComplexOperationsUsage.cs)
+* [Operations execution failure handling](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/OperationsExecutionFailureHandling.cs)
+* [Operations unhandled exceptions handling](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/OperationsUnhandledExceptionsHandling.cs)
+* [Failed operations self-rollback configuration](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/FailedOperationsSelfRollbackConfiguration.cs)
+* [Execution rollback failure handling](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/ExecutionRollbackFailureHandling.cs)
