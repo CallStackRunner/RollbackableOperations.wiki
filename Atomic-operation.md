@@ -7,5 +7,6 @@ When you invoked execution/rollback, you'll get an OperationResult, containing i
 
 Also there is an implementation of unhandled exception's in handlers you provided. If your handler throws an exception and doesn't caught it, such situation will produce failed OperationResult with message containing exception message.
 
+## Examples
 * [Example of usage](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/AtomicOperationsUsage.cs)
 * [Example of handling unhandled exceptions in handlers](https://github.com/CallStackRunner/RollbackableOperations/blob/master/RollbackableOperations.Examples/OperationsUnhandledExceptionsHandling.cs)
